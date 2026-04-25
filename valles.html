@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Región Oaxaca</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+    body{background:#f2f2f2;color:#333}
+
+    header{
+      background:#1e3a5f;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header a{color:white;text-decoration:none}
+
+    .hero{
+      height:50vh;
+      background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("Fvalle.jpg");
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{font-size:40px}
+
+    .contenido{
+      max-width:1000px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    .bloque{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      margin-bottom:30px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .bloque h2{
+      color:#1e3a5f;
+      margin-bottom:15px;
+      border-left:5px solid #ff6b35;
+      padding-left:10px;
+    }
+
+    .fila{
+      display:flex;
+      gap:20px;
+      align-items:flex-start;
+    }
+
+    .fila div{
+      flex:2;
+    }
+
+    .fila img{
+      flex:1;
+      max-width:200px;
+      border-radius:10px;
+    }
+
+    /* MINI GALERÍA POR SECCIÓN */
+    .mini-galeria{
+      display:flex;
+      gap:15px;
+      margin-top:15px;
+    }
+
+    .mini-galeria img{
+      width:100px;
+      height:80px;
+      object-fit:cover;
+      border-radius:8px;
+      transform:rotate(-2deg);
+      transition:.3s;
+    }
+
+    .mini-galeria img:nth-child(2){
+      transform:rotate(2deg);
+    }
+
+    .mini-galeria img:nth-child(3){
+      transform:rotate(-1deg);
+    }
+
+    .mini-galeria img:hover{
+      transform:scale(1.1) rotate(0);
+    }
+
+    footer{
+      background:#1e3a5f;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">← Volver</a>
+  <h2>Valles Centrales</h2>
+</header>
+
+<section class="hero">
+  <h1>Los Valles Centrales</h1>
+</section>
+
+<section class="contenido">
+
+  <div class="bloque">
+    <h2>1. Nombre de la región y ubicación</h2>
+
+    <div class="fila">
+      <div>
+        <p>La region se llama Valles Centrales y 
+          se ubica en el centro del estado de Oaxaca.</p>
+
+          <p>Incluye ciudades importantes como Oaxaca de Juarez, Tlacolula de Matamoros
+            , Etla y Zimatlan de Alvarez.
+          </p>
+               
+      </div>
+      <img src="V1.jpg">
+    </div>
+
+    
+  </div>
+
+  <div class="bloque">
+    <h2>2. Principales lugares turísticos</h2>
+    <p>Monte Albán (zona arqueológica)
+	•	Mitla
+	•	Hierve el Agua
+	•	Árbol del Tule
+	•	Centro histórico de Oaxaca de Juárez
+</p>
+    <div class="mini-galeria">
+      <img src="V2.jpg">
+      <img src="V3.jpg">
+      <img src="V4.jpg">
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>3. Tipo de turismo que ofrece</h2>
+    <p>•	Cultural e histórico
+	•	Gastronómico
+	•	Ecoturismo
+	•	Turismo artesanal</p>
+    <div class="mini-galeria">
+      <img src="V5.jpg">
+      <img src="V6.jpg">
+      
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>4. Cultura y tradiciones</h2>
+    <p>Fiestas como la Guelaguetza
+	•	Danzas tradicionales
+	•	Lenguas indígenas como zapoteco y mixteco
+	•	Artesanías (alebrijes, barro negro, textiles)</p>
+    <div class="mini-galeria">
+      <img src="V7.jpg">
+      <img src="V8.jpg">
+     
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>5. Gastronomía típica</h2>
+    <p>•	Mole (negro, rojo, coloradito)
+	•	Tlayudas
+	•	Chapulines
+	•	Tamales
+	•	Chocolate oaxaqueño</p>
+    <div class="mini-galeria">
+      <img src="V9.jpg">
+     
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>6. Clima y paisaje</h2>
+    <p>El clima es templado la mayor parte del año.
+Hay valles, montañas y ríos, con paisajes muy variados.</p>
+    <div class="mini-galeria">
+     
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>7. Importancia turística</h2>
+    <p>Es una de las regiones más importantes de Oaxaca porque combina historia, cultura, gastronomía y tradiciones, atrayendo turistas de todo México y del mundo.</p>
+    <div class="mini-galeria">
+     
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>8. Actividades que se pueden realizar</h2>
+    <p>•	Visitar zonas arqueológicas
+	•	Recorrer mercados
+	•	Probar comida típica
+	•	Tomar fotos
+	•	Senderismo
+	•	Comprar artesanías</p>
+    <div class="mini-galeria">
+      <img src="V10.jpg">
+      <img src="V11.jpg">
+     
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>9. Acceso o formas de llegar</h2>
+    <p>Se puede llegar por carretera o avión a Oaxaca de Juárez, que es el principal punto de acceso.</p>
+    <div class="mini-galeria">
+      
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>10. Problemas o retos turísticos</h2>
+    <p>•	Falta de promoción en algunas zonas
+	•	Conservación del medio ambiente
+	•	Saturación de turistas en lugares populares
+	•	Problemas de transporte en áreas rurales</p>
+    <div class="mini-galeria">
+      
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <p>Turismo Oaxaca</p>
+</footer>
+
+</body>
+</html>

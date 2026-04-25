@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Región Oaxaca</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+    body{background:#f2f2f2;color:#333}
+
+    header{
+      background:#1e3a5f;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header a{color:white;text-decoration:none}
+
+    .hero{
+      height:50vh;
+      background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("Fmixteca.jpg");
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{font-size:40px}
+
+    .contenido{
+      max-width:1000px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    .bloque{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      margin-bottom:30px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .bloque h2{
+      color:#1e3a5f;
+      margin-bottom:15px;
+      border-left:5px solid #ff6b35;
+      padding-left:10px;
+    }
+
+    .fila{
+      display:flex;
+      gap:20px;
+      align-items:flex-start;
+    }
+
+    .fila div{
+      flex:2;
+    }
+
+    .fila img{
+      flex:1;
+      max-width:200px;
+      border-radius:10px;
+    }
+
+    /* MINI GALERÍA POR SECCIÓN */
+    .mini-galeria{
+      display:flex;
+      gap:15px;
+      margin-top:15px;
+    }
+
+    .mini-galeria img{
+      width:100px;
+      height:80px;
+      object-fit:cover;
+      border-radius:8px;
+      transform:rotate(-2deg);
+      transition:.3s;
+    }
+
+    .mini-galeria img:nth-child(2){
+      transform:rotate(2deg);
+    }
+
+    .mini-galeria img:nth-child(3){
+      transform:rotate(-1deg);
+    }
+
+    .mini-galeria img:hover{
+      transform:scale(1.1) rotate(0);
+    }
+
+    footer{
+      background:#1e3a5f;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">← Volver</a>
+  <h2>Mixteca</h2>
+</header>
+
+<section class="hero">
+  <h1>La Mixteca</h1>
+</section>
+
+<section class="contenido">
+
+  <div class="bloque">
+    <h2>1. Nombre de la región y ubicación</h2>
+
+    <div class="fila">
+      <div>
+        <p>La Mixteca es una de las 8 regiones del estado de Oaxaca.
+Se extiende también hacia partes de Puebla y Guerrero, formando un territorio amplio de aproximadamente 40,000 km².
+Se divide en tres zonas principales:
+Mixteca Alta → montañosa y fría
+Mixteca Baja → más seca y cálida
+Mixteca de la Costa → cercana al mar </p>
+               
+      </div>
+      <img src="M1.jpg">
+    </div>
+
+    
+  </div>
+
+  <div class="bloque">
+    <h2>2. Principales lugares turísticos</h2>
+    <p>La región destaca por una gran diversidad de experiencias:
+    • Ecoturismo: cascadas, cañones, ríos, cuevas y paisajes áridos con cactáceas
+    • Turismo cultural: templos dominicos, sitios arqueológicos y museos
+    • Turismo gastronómico: rutas culinarias tradicionales
+    • Turismo rural y comunitario: fiestas, tradiciones y vida indígena
+Todo esto forma parte de la llamada Ruta de la Mixteca, que integra naturaleza y cultura.</p>
+    <div class="mini-galeria">
+      <img src="M2.jpg">
+      <img src="M3.jpg">
+      <img src="M4.jpg">
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>3. Tipo de turismo que ofrece</h2>
+    <p>Algunos destinos importantes dentro de la Mixteca son:
+Heroica Ciudad de Huajuapan de León (centro cultural y comercial) Santiago Apoala → famoso por sus cascadas y paisajes naturales
+        
+Santo Domingo Yanhuitlán → exconvento dominico impresionante
+ 
+San Juan Bautista Coixtlahuaca → arquitectura colonial
+                  
+Asunción Nochixtlán → punto de conexión regional</p>
+    <div class="mini-galeria">
+      <img src="M5.jpg">
+      <img src="M6.jpg">
+      
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>4. Cultura y tradiciones</h2>
+    <p>La Mixteca es hogar del pueblo indígena mixteco (Ñuu Savi), que significa “Pueblo de la lluvia”.
+Sus características culturales:
+    • Lengua mixteca (con muchas variantes)
+    • Danzas tradicionales como el Jarabe Mixteco
+    • Fiestas patronales con música de banda
+    • Uso de trajes típicos y rebozos
+    • Artesanías (barro, textiles, metalurgia)</p>
+    <div class="mini-galeria">
+      <img src="M7.jpg">
+      <img src="M8.jpg">
+      <img src="M9.jpg">
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>5. Gastronomía típica</h2>
+    <p>La Mixteca tiene una cocina muy reconocida:
+    • Mole de caderas (platillo emblemático)
+    • Barbacoa de borrego
+    • Pozole mixteco
+    • Caldo de caderas
+    • Platillos a base de maíz
+Su gastronomía es resultado de la mezcla indígena y española.</p>
+    <div class="mini-galeria">
+      <img src="M10.jpg">
+      <img src="M11.jpg">
+      <img src="M12.jpg">
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>6. Clima y paisaje</h2>
+    <p>El paisaje es muy variado:
+    • Montañas escarpadas y cañadas profundas
+    • Zonas áridas con vegetación xerófila
+    • Valles y ríos
+Colores característicos:
+    • Tonos ocres, rojos y verdes
+    • Gran presencia de cactáceas
+Clima:
+    • Variable: desde templado/frío en zonas altas hasta cálido y seco en zonas bajas.</p>
+    <div class="mini-galeria">
+      <img src="M13.jpg">
+      <img src="M14.jpg">
+      
+    </div>
+  </div>
+
+  
+
+  <div class="bloque">
+    <h2>7. Acceso o formas de llegar</h2>
+    <p>Puedes llegar a la Mixteca desde la ciudad de Oaxaca o estados cercanos:
+Desde Oaxaca capital:
+    • Carretera Oaxaca – Nochixtlán – Huajuapan (190/135D)
+    • Tiempo aproximado: 3 a 4 horas
+Transporte:
+    • Autobuses (ADO, AU y líneas regionales)
+    • Colectivos y taxis locales
+    • Auto particular (recomendado para explorar mejor)
+Ejemplo:
+A la presa de Yosocuta se llega pasando por Huajuapan y luego carretera hacia Juxtlahuaca</p>
+    
+  </div>
+
+ 
+
+</section>
+
+<footer>
+  <p>Turismo Oaxaca</p>
+</footer>
+
+</body>
+</html>
